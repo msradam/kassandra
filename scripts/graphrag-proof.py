@@ -48,12 +48,12 @@ TESTS = [
     {
         "app": "Calliope Books",
         "spec": "demos/calliope-books/openapi.json",
-        "endpoint": "GET /api/books/{id}/recommendations",
-        "endpoint_path": "/api/books/{id}/recommendations",
-        "prompt_detail": "Test with book id=1, limit=5. No auth required.",
+        "endpoint": "GET /api/books/{id}/reviews",
+        "endpoint_path": "/api/books/{id}/reviews",
+        "prompt_detail": "Test with book id=1. No auth required.",
         "schema_fields": [
-            "source_book", "by_author", "by_genre", "top_rated", "total",
-            "id", "title", "author", "genre", "avg_rating", "review_count",
+            "reviews", "id", "book_id", "user_id", "username",
+            "rating", "comment", "created_at",
         ],
     },
     {
